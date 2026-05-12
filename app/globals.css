@@ -1,0 +1,253 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* MedLocate Design System */
+  --color-primary: #0A7C6E;
+  --color-primary-light: #13A394;
+  --color-primary-50: #E0F4F1;
+  --color-secondary: #0D1F3C;
+  --color-accent: #F4A83A;
+  --color-accent-light: #FEF3C7;
+  --color-surface: #FFFFFF;
+  --color-bg: #F7F8FA;
+  --color-bg-alt: #EEF0F5;
+  --color-text-primary: #1A1A2E;
+  --color-text-secondary: #5A5A72;
+  --color-border: #E2E8F0;
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-danger: #EF4444;
+  --color-verified: #6366F1;
+
+  /* Map to shadcn tokens */
+  --background: var(--color-bg);
+  --foreground: var(--color-text-primary);
+  --card: var(--color-surface);
+  --card-foreground: var(--color-text-primary);
+  --popover: var(--color-surface);
+  --popover-foreground: var(--color-text-primary);
+  --primary: var(--color-primary);
+  --primary-foreground: #FFFFFF;
+  --secondary: var(--color-bg-alt);
+  --secondary-foreground: var(--color-secondary);
+  --muted: var(--color-bg-alt);
+  --muted-foreground: var(--color-text-secondary);
+  --accent: var(--color-accent);
+  --accent-foreground: var(--color-secondary);
+  --destructive: var(--color-danger);
+  --destructive-foreground: #FFFFFF;
+  --border: var(--color-border);
+  --input: var(--color-border);
+  --ring: var(--color-primary);
+  --radius: 0.75rem;
+
+  /* Sidebar */
+  --sidebar: var(--color-surface);
+  --sidebar-foreground: var(--color-text-primary);
+  --sidebar-primary: var(--color-primary);
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: var(--color-primary-50);
+  --sidebar-accent-foreground: var(--color-primary);
+  --sidebar-border: var(--color-border);
+  --sidebar-ring: var(--color-primary);
+
+  /* Charts */
+  --chart-1: var(--color-primary);
+  --chart-2: var(--color-accent);
+  --chart-3: var(--color-verified);
+  --chart-4: var(--color-success);
+  --chart-5: var(--color-warning);
+}
+
+.dark {
+  --background: #0D1F3C;
+  --foreground: #F7F8FA;
+  --card: #1A2D4A;
+  --card-foreground: #F7F8FA;
+  --popover: #1A2D4A;
+  --popover-foreground: #F7F8FA;
+  --primary: #13A394;
+  --primary-foreground: #FFFFFF;
+  --secondary: #1A2D4A;
+  --secondary-foreground: #F7F8FA;
+  --muted: #1A2D4A;
+  --muted-foreground: #8B9AB8;
+  --accent: #F4A83A;
+  --accent-foreground: #0D1F3C;
+  --destructive: #EF4444;
+  --destructive-foreground: #FFFFFF;
+  --border: #2D3F5C;
+  --input: #2D3F5C;
+  --ring: #13A394;
+  --sidebar: #1A2D4A;
+  --sidebar-foreground: #F7F8FA;
+  --sidebar-primary: #13A394;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #0A7C6E;
+  --sidebar-accent-foreground: #FFFFFF;
+  --sidebar-border: #2D3F5C;
+  --sidebar-ring: #13A394;
+}
+
+@theme inline {
+  --font-sans: 'Inter', 'Inter Fallback', system-ui, sans-serif;
+  --font-serif: 'Plus Jakarta Sans', 'Plus Jakarta Sans Fallback', serif;
+  --font-mono: 'JetBrains Mono', 'JetBrains Mono Fallback', monospace;
+  
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* Custom MedLocate colors */
+  --color-med-primary: #0A7C6E;
+  --color-med-primary-light: #13A394;
+  --color-med-primary-50: #E0F4F1;
+  --color-med-secondary: #0D1F3C;
+  --color-med-accent: #F4A83A;
+  --color-med-accent-light: #FEF3C7;
+  --color-med-success: #10B981;
+  --color-med-warning: #F59E0B;
+  --color-med-danger: #EF4444;
+  --color-med-verified: #6366F1;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Shimmer animation for skeleton loaders */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    #f0f0f0 25%,
+    #e0e0e0 50%,
+    #f0f0f0 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* Road animation for page loader */
+@keyframes road-move {
+  0% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: -20;
+  }
+}
+
+/* Pulsing user location dot */
+@keyframes pulse-ring {
+  0% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 1.5s ease-out infinite;
+}
+
+/* Flashing light animation */
+@keyframes flash {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}
+
+.animate-flash {
+  animation: flash 0.5s ease-in-out infinite;
+}
+
+.animate-flash-delay {
+  animation: flash 0.5s ease-in-out infinite;
+  animation-delay: 0.25s;
+}
+
+/* Wheel rotation */
+@keyframes spin-wheel {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-wheel {
+  animation: spin-wheel 0.5s linear infinite;
+}
+
+/* Exhaust puff */
+@keyframes exhaust {
+  0% {
+    opacity: 0.8;
+    transform: scale(1) translateX(0);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.5) translateX(-10px);
+  }
+}
+
+.animate-exhaust {
+  animation: exhaust 0.8s ease-out infinite;
+}
